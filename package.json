@@ -1,0 +1,1 @@
+{"dependencies":{},"description":"Call All Gemini relay - forwards generateContent calls from a Gemini-supported region","engines":{"node":">=18"},"main":"server.js","name":"callchat-gemini-relay","private":true,"scripts":{"start":"node server.js"},"version":"1.0.0"}
